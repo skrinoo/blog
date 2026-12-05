@@ -68,7 +68,7 @@
     "hastscript": "^9.0.3",
     "katex": "^0.19.1",
     "l2d-widget": "^0.1.1",
-    "marked": "^18.2.1",
+    "marked": "^18.4.0",
     "mdast-util-to-string": "^4.0.0",
     "pagefind": "^1.6.0",
     "pako": "^3.0.3",
@@ -93,7 +93,7 @@
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.2.0",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.170.0"
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "^1.11.0",
@@ -109,6 +109,6 @@
     "postcss-import": "^16.1.1",
     "postcss-nesting": "^14.0.3",
     "rehype-callouts": "^2.2.0",
-    "subset-font": "^2.9.0"
+    "subset-font": "^2.10.0"
   }
 }
