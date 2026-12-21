@@ -4,7 +4,7 @@ published: 2026-12-18T17:30:00+08:00
 description: 记录一些知识点，工具使用和例题。
 tags: [学习,CTF]
 category: 学习笔记
-draft: true
+draft: false
 ---
 # SQL学习笔记
 
